@@ -1,0 +1,13 @@
+class Rectangle:
+    def __init__(self, color, length=9, width=8):
+        self.color = color
+        self.length = length
+        self.width = width
+
+rectangle1 = Rectangle('pink', length=4, width=5)
+rectangle2 = Rectangle('brown', width=7, length=3)
+rectangle3 = Rectangle('red')
+
+print(rectangle1.length, rectangle1.width)
+print(rectangle2.length, rectangle2.width)
+print(rectangle3.length, rectangle3.width)
